@@ -1,0 +1,27 @@
+# source variable: CAUSAL_PROMPT_TEMPLATE
+다음 AI 뉴스 chunk를 3가지 인과 프레임으로 분석해주세요.
+
+[AI 뉴스 chunk]: {chunk}
+
+[AI 위험 인과 프레임 분류 기준]:
+{causal_frames}
+
+위 3개 카테고리에서 각각 가장 적절한 값을 선택하고, 그 이유를 3줄 이내로 설명하세요.
+
+**반드시 다음 JSON 형식으로만 답변하세요:**
+{{
+  "entity": "선택된 값 (인간/AI/기타 중 하나)",
+  "entity_reason": "entity 선택 근거 (3줄 이내)",
+  "intentionality": "선택된 값 (의도적/의도하지않은/기타 중 하나)",
+  "intentionality_reason": "intentionality 선택 근거 (3줄 이내)",
+  "timing": "선택된 값 (배포전/배포후/기타 중 하나)",
+  "timing_reason": "timing 선택 근거 (3줄 이내)"
+}}
+
+답변 주의사항:
+- 모든 필드 필수 입력
+- 정확한 값만 사용 (위 목록에서만 선택)
+- 특수문자, 제어문자, 줄바꿈 사용 금지
+- JSON 외 다른 내용 금지
+
+JSON 응답:

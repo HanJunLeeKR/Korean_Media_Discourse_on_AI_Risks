@@ -1,0 +1,17 @@
+Item,Model category,Model n,Agreed,Precision,Recall_lower,F1_lower,F1_upper
+Entity,AI,54,54,1.0,0.831,0.908,1.0
+Entity,Other,5,5,1.0,0.312,0.476,1.0
+Entity,Human,171,160,0.936,1.0,0.967,0.967
+Intent,Other,3,3,1.0,0.273,0.429,1.0
+Intent,Intentional,18,18,1.0,0.692,0.818,1.0
+Intent,Unintentional,209,201,0.962,1.0,0.98,0.98
+Timing,Other,8,7,0.875,0.636,0.737,0.933
+Timing,Pre-deployment,16,16,1.0,0.762,0.865,1.0
+Timing,Post-deployment,206,202,0.981,0.995,0.988,0.99
+Domain,"AI system safety, failures, & limitations",45,42,0.933,0.75,0.832,0.966
+Domain,Socioeconomic & environmental,78,71,0.91,0.877,0.893,0.953
+Domain,Malicious actors & misuse,37,33,0.892,0.717,0.795,0.943
+Domain,Misinformation,23,22,0.957,0.579,0.721,0.978
+Domain,Human-computer interaction,14,13,0.929,0.448,0.605,0.963
+Domain,Discrimination & toxicity,9,8,0.889,0.333,0.485,0.941
+Domain,Privacy & security,24,24,1.0,0.585,0.738,1.0
